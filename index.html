@@ -813,8 +813,37 @@
 
     @media (max-width: 680px) {
       .page { width: min(100% - 28px, 1180px); }
-      .topbar-inner { align-items: flex-start; flex-direction: column; }
-      .nav-pills { justify-content: flex-start; }
+      .topbar {
+        position: sticky;
+      }
+      .topbar-inner {
+        align-items: center;
+        flex-direction: row;
+        gap: 10px;
+        padding: 8px 0;
+      }
+      .logo {
+        width: min(148px, 38vw);
+      }
+      .nav-pills {
+        flex: 1;
+        justify-content: flex-end;
+        gap: 5px;
+      }
+      .nav-pills a {
+        display: none;
+      }
+      .period-pill {
+        display: none;
+      }
+      .theme-switcher {
+        gap: 3px;
+        padding: 3px;
+      }
+      .theme-btn {
+        padding: 7px 8px;
+        font-size: 0.72rem;
+      }
       .hero { padding-top: 36px; }
       .hero-answer,
       .impact-grid,
